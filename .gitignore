@@ -1,0 +1,8 @@
+# generated evidence (rebuilt by backtest.py / demo.py / run.py)
+out/
+# local environment / secrets — never commit
+.env
+*.keypair.json
+*.pem
+__pycache__/
+*.pyc

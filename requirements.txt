@@ -1,0 +1,2 @@
+# Stdlib-only: no dependencies to install.
+# Python 3.10+ is all you need: python3 backtest.py
